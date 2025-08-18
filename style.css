@@ -10,6 +10,7 @@
 
 body {
     display: flex;
+    background-color: rgb(49, 49, 49);
 
     height: 100vh;
     width: 100vw;
@@ -21,9 +22,10 @@ body {
 #calculator {
     display: flex;
     padding: 1rem;
-    background-color: rgb(209, 234, 255);
+    background-color: rgb(93, 148, 194);
 
     border-radius: 4%;
+    box-shadow: 0px 0px 2rem 8px #0f0f0f;
 
     height: 600px;
     width: 450px;
@@ -39,7 +41,7 @@ body {
 }
 
 #output-display > p {
-    font-size: 36px;
+    font-size: 3.3rem;
     margin-right: 2rem;
 }
 
@@ -53,6 +55,42 @@ body {
 }
 
 #buttons {
-    display: flex   ;
+    display: flex;
+
+    padding: 8px;
+
     flex: 5;
+    gap: 8px;
+}
+
+#main-buttons {
+    display: flex;
+    
+    flex: 4;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.operator, .number {
+    display: flex;
+    background-color: #e7e7e7;
+
+    font-size: 2rem;
+
+    border-radius: 1rem;
+    text-align: center;
+    
+    flex: 1 1 25%;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+#operators {
+    display: flex;
+
+    gap: 8px;
+    flex-direction: column;
+    flex: 1.2;
 }
