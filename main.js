@@ -13,6 +13,9 @@ function multiply(a, b) {
 
 
 function divide(a, b) {
+    if (a === 0 || b === 0) {
+        return a || b;
+    }
     return a / b;
 }
 
@@ -124,6 +127,6 @@ clearButton.addEventListener('click', () => {
     firstOperand = '';
     lastOperand = '';
     operator = '';
-    
+
     outputDisplay.textContent = `0`;
 })
