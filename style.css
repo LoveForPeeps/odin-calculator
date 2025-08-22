@@ -20,6 +20,13 @@ body {
     align-items: center;
 }
 
+#clear-button {
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
 #calculator {
     display: flex;
     padding: 1rem;

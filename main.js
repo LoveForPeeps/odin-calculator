@@ -118,3 +118,12 @@ buttons.addEventListener('click', (e) => {
 
     outputDisplay.textContent = `${firstOperand}${operator}${lastOperand}` || 0;
 })
+
+const clearButton = document.querySelector('#clear-button');
+clearButton.addEventListener('click', () => {
+    firstOperand = '';
+    lastOperand = '';
+    operator = '';
+    
+    outputDisplay.textContent = `0`;
+})
